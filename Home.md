@@ -16,3 +16,7 @@ This iteration was started with some refactorings of what one us thought was not
 We used feature branches in this iteration, they were slightly annoying to get started with, but easy once we got used to it.
 
 One of the authors forgot to run the tests before a pull request, this was not caught by the reviewer either. This type of issue should be caught automatically by the continuous integration server.
+
+We tried unit test code coverage using IntelliJ code coverage tool, the result was 100% coverage on everything but the main method.
+
+We tried cyclomatic complexity using MetricsReloaded for IntelliJ, the worst cyclomatic complexity for methods was 6 for the pig latin word translator method, and average method complexity was 2. This information is quite useless.
