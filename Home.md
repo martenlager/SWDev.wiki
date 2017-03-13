@@ -14,3 +14,5 @@ Eventually work overlapped and we had to deal with merge conflicts. At one point
 This iteration was started with some refactorings of what one us thought was not clean code. This lead to a discussion on what was clean code. There was no consensus on what clean code really means, we think there might be a conflict between clean code and readability. In the end we decided that the specific refactorings were reasonable.
 
 We used feature branches in this iteration, they were slightly annoying to get started with, but easy once we got used to it.
+
+One of the authors forgot to run the tests before a pull request, this was not caught by the reviewer either. This type of issue should be caught automatically by the continuous integration server.
