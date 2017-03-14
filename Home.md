@@ -20,3 +20,5 @@ One of the authors forgot to run the tests before a pull request, this was not c
 We tried unit test code coverage using IntelliJ code coverage tool, the result was 100% coverage on everything but the main method.
 
 We tried cyclomatic complexity using MetricsReloaded for IntelliJ, the worst cyclomatic complexity for methods was 6 for the pig latin word translator method, and average method complexity was 2. This information is quite useless.
+
+## Iteration 4 ##
